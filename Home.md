@@ -4,7 +4,7 @@ Cloud Insurance Co. is a modern insurance company for the 21st century.
 
 The application showcases cognitive and cloud computing ideas in the context of insurance. The company provides its clients with a website and a mobile app.
 
-  <img src="screenshots/logged.png" width="400" />
+  <img src="https://github.com/IBM-Bluemix/cloudco-insurance/raw/master/xdocs/logged.png" width="400" />
 
 The microservice based architecture, running on the IBM Bluemix cloud, illustrates how a mobile app interacts with the [Watson Conversation](https://new-console.ng.bluemix.net/catalog/services/conversation) and [Tone Analyzer](https://new-console.ng.bluemix.net/catalog/services/tone-analyzer) services.
 
@@ -20,14 +20,14 @@ And what better option these days than a mobile app to support the chatbot imple
 
 Built for iOS 10 and Swift 3, the iOS app gives the company clients a simple way to get information on their health benefits and to file claims.
 
-  <img src="screenshots/ios-home.png" width="200"/>
-  <img src="screenshots/ios-chat.png" width="200"/>
+  <img src="https://github.com/IBM-Bluemix/cloudco-insurance/raw/master/xdocs/ios-home.png" width="200"/>
+  <img src="https://github.com/IBM-Bluemix/cloudco-insurance/raw/master/xdocs/ios-chat.png" width="200"/>
 
 ## Real-time conversation tracking and analysis
 
 As clients interact with the chatbot, the conversations they are having with the chatbot are logged for further analysis.
 
-  <img src="screenshots/dashboard.png" width="400"/>
+  <img src="https://github.com/IBM-Bluemix/cloudco-insurance/raw/master/xdocs/dashboard.png" width="400"/>
 
 Using [Watson Tone Analyzer](https://new-console.ng.bluemix.net/catalog/services/tone-analyzer), the company is able to detect positive conversations where the clients got exactly what they wanted, giving an opportunity for a follow-up.
 
