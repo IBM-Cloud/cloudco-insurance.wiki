@@ -6,7 +6,7 @@ The application showcases cognitive and cloud computing ideas in the context of 
 
   ![Home](https://github.com/IBM-Cloud/cloudco-insurance/raw/master/xdocs/logged.png)
 
-The microservice based architecture, running on the IBM Cloud, illustrates how a modern app interacts with the [Watson Assistant](https://console.bluemix.net/catalog/services/conversation) and [Tone Analyzer](https://console.bluemix.net/catalog/services/tone-analyzer) services.
+The microservice based architecture, running on the IBM Cloud, illustrates how a modern app interacts with the [Watson Assistant](https://console.bluemix.net/catalog/services/conversation) and [Tone Analyzer](https://console.bluemix.net/catalog/services/tone-analyzer) services. Users are managed within the [Cloud Directory of the App ID service](https://console.bluemix.net/catalog/services/app-id). Insurance benefits for individual accounts and the chat logs are stored in databases managed by [IBM Cloudant](https://console.bluemix.net/catalog/services/cloudant).
 
   ![Architecture Diagram](https://github.com/IBM-Cloud/cloudco-insurance/raw/master/architecture.png)
 
